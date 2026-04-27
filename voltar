@@ -1,0 +1,16 @@
+<!-- Passo 2 da Aventura -->
+<div class="passo" id="passo-2">
+    <p>Você decidiu seguir pela trilha da direita e encontrou um rio.</p>
+    <!-- Botão de avanço (que você já fez) -->
+    <button class="btn-proximo" data-proximo="3">Atravessar o rio</button>
+    
+    <!-- NOVO: Botão de voltar -->
+    <!-- Ele aponta para o ID do passo anterior (passo-1) -->
+    <button class="btn-voltar" data-voltar="1">Voltar ao início</button>
+</div>
+
+<!-- Passo 1 da Aventura -->
+<div class="passo ativo" id="passo-1">
+    <p>Você está numa bifurcação.</p>
+    <button class="btn-proximo" data-proximo="2">Seguir pela direita</button>
+</div>
