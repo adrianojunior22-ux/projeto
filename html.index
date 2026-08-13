@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garagem do Adriano | Gol Quadrado 92</title>
+    <style>
+        /* Estilos Gerais */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #ffe600;
+            color: #121212;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 5px solid #d4be00;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Seções do Blog */
+        section {
+            background-color: #1e1e1e;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            border-left: 5px solid #ffe600;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            color: #ffe600;
+            margin-top: 0;
+            font-size: 1.8rem;
+            border-bottom: 1px solid #333;
+            padding-bottom: 0.5rem;
+        }
+
+        /* Destaques e Listas */
+        .car-specs {
+            list-style: none;
+            padding: 0;
+        }
+
+        .car-specs li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #2a2a2a;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .car-specs li strong {
+            color: #ffe600;
+        }
+
+        .highlight-box {
+            background-color: #292929;
+            border: 1px dashed #ffe600;
+            padding: 1rem;
+            margin-top: 1rem;
+            border-radius: 4px;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #0a0a0a;
+            color: #777;
+            font-size: 0.9rem;
+            margin-top: 4rem;
+        }
+
+        footer span {
+            color: #ffe600;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Garagem do Adriano</h1>
+        <p>A história e os detalhes do lendário Gol Quadrado 1992</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Apresentação -->
+        <section>
+            <h2>O Projeto: Gol Quadrado 92 Amarelo</h2>
+            <p>Seja bem-vindo ao meu blog! Aqui vou compartilhar os detalhes do meu orgulho: um <strong>VW Gol Quadrado ano 1992</strong>. Esse carro chama a atenção por onde passa, ostentando uma pintura amarela marcante e um visual que equilibra a nostalgia dos anos 90 com muita personalidade.</p>
+            <p>O grande diferencial estético são as clássicas <strong>rodas aranha pintadas em amarelo</strong>, acompanhando a cor da carroceria e criando um visual único e exclusivo da época de ouro dos customizados.</p>
+        </section>
+
+        <!-- Ficha Técnica / Características -->
+        <section>
+            <h2>Características do Modelo</h2>
+            <p>O Gol de 1992 traz as famosas linhas retas que consagraram a família "Quadrada" da Volkswagen no Brasil. Abaixo estão as principais características do meu projeto:</p>
+            <ul class="car-specs">
+                <li><span>Ano/Modelo:</span> <strong>1992</strong></li>
+                <li><span>Cor Exterior:</span> <strong>Amarelo</strong></li>
+                <li><span>Rodas:</span> <strong>Modelo Aranha (Customizadas em Amarelo)</strong></li>
+                <li><span>Estilo de Carroceria:</span> <strong>Hatchback de 3 portas</strong></li>
+            </ul>
+        </section>
+
+        <!-- Mecânica -->
+        <section>
+            <h2>Coração Valente: O Motor CHT 1.6</h2>
+            <p>Sob o capô, o Gol está equipado com o tradicional motor <strong>CHT 1.6 (Compound High Turbulence)</strong>. Conhecido pela sua robustez e excelente torque em baixas rotações, esse motor é ideal para o uso diário e passeios de fim de semana.</p>
+            
+            <h3>Pontos Fortes da Mecânica:</h3>
+            <ul>
+                <li><strong>Economia e Confiabilidade:</strong> O motor CHT é famoso pela mecânica simples e barata de manter, além de ser extremamente econômico.</li>
+                <li><strong>Manutenção Descomplicada:</strong> Praticamente qualquer mecânico conhece a sua estrutura, facilitando reparos e regulagens periódicas.</li>
+                <li><strong>Durabilidade:</strong> Um motor valente que, com a troca de óleo e água em dia, roda por muitos anos sem dar dor de cabeça.</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Nota do Adriano:</strong> O ronco clássico e o comportamento desse motor carburado trazem de volta a verdadeira experiência de dirigir um carro nacional autêntico dos anos 90.
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Blog do Adriano - Gol Quadrado 92. Criado com paixão por carros antigos. <span>🚗⚡</span></p>
+    </footer>
+
+</body>
+</html>
